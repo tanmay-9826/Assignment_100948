@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Sunbeam Infotech</title>
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body class="min-vh-100 d-flex flex-column" style="background-color: #e8eff7;">
+
+  <!-- 1. Header & Navigation Bar -->
+  <header class="sticky-top shadow-sm w-100" style="background-color: #082a5d;">
+    <nav class="navbar navbar-expand-md navbar-dark py-3 px-3 px-md-5">
+      <div class="container-fluid">
+        <!-- College Logo & Name -->
+        <a class="navbar-brand d-flex align-items-center gap-3" href="./index.html">
+          <span
+            class="rounded-circle bg-warning text-dark fw-bold d-inline-flex align-items-center justify-content-center"
+            style="width: 38px; height: 38px;">
+            S
+          </span>
+          <div class="lh-1">
+            <div class="fw-bold fs-6 text-white">Sunbeam Infotech</div>
+            <small class="text-white-50 d-block mt-1" style="font-size: 0.7rem;">
+              Empowering Careers Through Technology
+            </small>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav gap-2 gap-md-3 mt-3 mt-md-0">
+            <li class="nav-item">
+              <a class="nav-link text-white small fw-medium" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white small fw-medium" href="./courses.html">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white small fw-medium" href="./admission.html">Admission</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white small fw-medium" href="./contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white small fw-medium" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white small fw-medium" href="./login.html">Login</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-warning small fw-bold" aria-current="page"
+                href="./register.html">Register</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 2. Main Registration Card Section -->
+  <main class="flex-grow-1 d-flex align-items-center justify-content-center py-5 px-3">
+    <div class="card border-0 rounded-4 shadow-lg w-100" style="max-width: 440px;">
+      <div class="card-body p-4 p-sm-5">
+
+        <div class="text-center mb-4">
+          <h2 class="fw-bold text-dark mb-1">Create Account</h2>
+          <p class="text-secondary small mb-0">Register to get started with Sunbeam Infotech</p>
+        </div>
+
+        <form action="#" method="POST">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold small text-dark">Full Name</label>
+            <input type="text" class="form-control py-2 px-3" id="name" name="name" placeholder="Enter your full name"
+              required>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold small text-dark">Email Address</label>
+            <input type="email" class="form-control py-2 px-3" id="email" name="email" placeholder="Enter your email"
+              required>
+          </div>
+
+          <div class="mb-3">
+            <label for="phone" class="form-label fw-semibold small text-dark">Phone Number</label>
+            <input type="tel" class="form-control py-2 px-3" id="phone" name="phone"
+              placeholder="Enter your phone number" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label fw-semibold small text-dark">Password</label>
+            <input type="password" class="form-control py-2 px-3" id="password" name="password"
+              placeholder="Create a password" required>
+          </div>
+
+          <div class="mb-4">
+            <label for="con_password" class="form-label fw-semibold small text-dark">Confirm Password</label>
+            <input type="password" class="form-control py-2 px-3" id="con_password" name="con_password"
+              placeholder="Confirm your password" required>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold mb-3"
+            style="background-color: #082a5d; border-color: #082a5d;">
+            Register
+          </button>
+
+          <div class="text-center small">
+            <span class="text-secondary">Already have an account?</span>
+            <a href="./login.html" class="link-primary text-decoration-none fw-semibold ms-1">Login</a>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- 3. Footer Containing College Contact Information -->
+  <footer id="contact" class="text-white text-center pt-5 pb-4 w-100 mt-auto" style="background-color: #102a52;">
+    <div class="container">
+      <h6 class="fw-bold mb-2">Sunbeam Infotech</h6>
+      <p class="mb-1 text-white-50 small">Address: Pune, Maharashtra, India</p>
+      <p class="mb-1 text-white-50 small">Email: info@sunbeaminfo.in</p>
+      <p class="mb-4 text-white-50 small">Phone: +91 20 2440 3095</p>
+
+      <hr class="border-white border-opacity-25 my-4">
+
+      <p class="mb-0 text-white-50 small">
+        &copy; 2026 Sunbeam Infotech. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://jsdelivr.net"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaSQQxNDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

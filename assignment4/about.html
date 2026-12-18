@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Infotech - College Admission</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+</head>
+
+<body class="fg-body" style="background-color: #e8eff7;">
+
+    <!-- 1. Header & Navigation Bar -->
+    <header class="sticky-top shadow-sm" style="background-color: #082a5d;">
+        <nav class="navbar md:navbar-expand py-3 px-4 md:px-9 bg-muted-primary">
+            <div class="container-fluid">
+                <!-- College Logo & Name -->
+                <a class="navbar-brand d-flex align-items-center gap-3" href="#home">
+                    <span
+                        class="rounded-circle bg-warning text-dark fw-bold d-inline-flex align-items-center justify-content-center"
+                        style="width: 38px; height: 38px;">
+                        S
+                    </span>
+                    <div class="lh-1">
+                        <div class="fw-bold fs-md text-white">Sunbeam Infotech</div>
+                        <small class="fg-white fg-opacity-70 d-block mt-1" style="font-size: 0.7rem;">
+                            Empowering Careers Through Technology
+                        </small>
+                    </div>
+                </a>
+
+                <!-- Mobile Drawer Toggle Button -->
+                <button class="btn navbar-toggler text-white" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#mainNavDrawer" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Responsive Navigation Drawer -->
+                <dialog class="md:drawer drawer-end" id="mainNavDrawer" aria-label="Main Navigation">
+                    <div class="drawer-header border-bottom">
+                        <h5 class="drawer-title fw-bold">Sunbeam Infotech</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body justify-content-end">
+                        <ul class="navbar-nav gap-2 md:gap-5">
+                            <li class="nav-item">
+                                <a class="nav-link text-white text-sm fw-medium" href="./index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white text-sm fw-medium" href="./courses.html">Courses</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active text-warning text-sm fw-medium" href="./admission.html">Admission</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white text-sm fw-medium" href="./contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white text-sm fw-medium" href="./about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white text-sm fw-medium" href="./login.html">login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white text-sm fw-medium" href="./register.html">register</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. About Hero Banner -->
+    <section class="text-white py-9 px-4 text-center" style="background-color: #0d3673;">
+        <div class="container">
+            <span class="badge bg-warning text-dark fw-semibold mb-3 px-4 py-2 rounded-pill">
+                Authorised Training Centre of C-DAC
+            </span>
+            <h1 class="fs-3xl fw-bold mb-3">About Sunbeam Infotech</h1>
+            <p class="fs-md fg-white fg-opacity-80 mx-auto" style="max-width: 720px;">
+                Transforming aspiring engineers into industry-ready software professionals since the late 1990s through
+                practical training, mentorship, and strong corporate partnerships.
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. Who We Are & Key Statistics -->
+    <section class="py-9 px-4">
+        <div class="container">
+            <div class="bg-white rounded-7 shadow-sm p-6 md:p-9">
+                <div class="row g-7 align-items-center">
+                    <div class="col-12 lg:col-7">
+                        <span class="badge bg-subtle-primary fg-primary fw-semibold mb-2">Who We Are</span>
+                        <h2 class="fs-xl fw-bold mb-4" style="color: #082a5d;">
+                            A Premier IT Competency &amp; Training Center
+                        </h2>
+                        <p class="fg-2 mb-4">
+                            Established in the late 1990s, <strong>Sunbeam Group</strong> has grown from a focused
+                            software training initiative into a multi-technology, multi-location competency center and
+                            turnkey solutions provider.
+                        </p>
+                        <p class="fg-2 mb-5">
+                            Recognized as one of India's top C-DAC Authorized Training Centres, we bridge the gap
+                            between academic theory and real-world software engineering with intensive hands-on labs,
+                            live projects, and dedicated placement support.
+                        </p>
+
+                        <!-- Core Strengths Grid -->
+                        <div class="row g-3">
+                            <div class="col-12 sm:col-6">
+                                <div class="p-3 rounded-5 bg-1 border d-flex align-items-center gap-3">
+                                    <span class="badge bg-primary text-white rounded-circle p-2">&#10003;</span>
+                                    <span class="fw-semibold text-sm">Industry-Experienced Faculty</span>
+                                </div>
+                            </div>
+                            <div class="col-12 sm:col-6">
+                                <div class="p-3 rounded-5 bg-1 border d-flex align-items-center gap-3">
+                                    <span class="badge bg-primary text-white rounded-circle p-2">&#10003;</span>
+                                    <span class="fw-semibold text-sm">Dedicated Placement Cell</span>
+                                </div>
+                            </div>
+                            <div class="col-12 sm:col-6">
+                                <div class="p-3 rounded-5 bg-1 border d-flex align-items-center gap-3">
+                                    <span class="badge bg-primary text-white rounded-circle p-2">&#10003;</span>
+                                    <span class="fw-semibold text-sm">Modern Computing Labs</span>
+                                </div>
+                            </div>
+                            <div class="col-12 sm:col-6">
+                                <div class="p-3 rounded-5 bg-1 border d-flex align-items-center gap-3">
+                                    <span class="badge bg-primary text-white rounded-circle p-2">&#10003;</span>
+                                    <span class="fw-semibold text-sm">Project-Driven Curriculum</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Track Record Card -->
+                    <div class="col-12 lg:col-5">
+                        <div class="rounded-7 p-6 text-white shadow-sm" style="background-color: #082a5d;">
+                            <h5 class="fw-bold mb-5 text-center border-bottom border-white border-opacity-20 pb-3">
+                                Our Track Record
+                            </h5>
+                            <div class="row g-5 text-center">
+                                <div class="col-6">
+                                    <div class="fs-2xl fw-bold text-warning">25+</div>
+                                    <div class="text-xs fg-white fg-opacity-80 mt-1">Years of Excellence</div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="fs-2xl fw-bold text-warning">50,000+</div>
+                                    <div class="text-xs fg-white fg-opacity-80 mt-1">Students Trained</div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="fs-2xl fw-bold text-warning">200+</div>
+                                    <div class="text-xs fg-white fg-opacity-80 mt-1">Recruiting Partners</div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="fs-2xl fw-bold text-warning">50+</div>
+                                    <div class="text-xs fg-white fg-opacity-80 mt-1">Technical Courses</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Footer Containing College Contact Information -->
+    <footer id="contact" class="text-white text-center pt-8 pb-5" style="background-color: #102a52;">
+        <div class="container">
+            <h6 class="fw-bold mb-2">Sunbeam Infotech</h6>
+            <p class="mb-1 fg-white fg-opacity-70 text-xs">Address: Pune, Maharashtra, India</p>
+            <p class="mb-1 fg-white fg-opacity-70 text-xs">Email: info@sunbeaminfo.in</p>
+            <p class="mb-5 fg-white fg-opacity-70 text-xs">Phone: +91 20 2440 3095</p>
+
+            <hr class="border-white border-opacity-20 my-4">
+
+            <p class="mb-0 fg-white fg-opacity-60 text-xs">
+                &copy; 2026 Sunbeam Infotech. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
