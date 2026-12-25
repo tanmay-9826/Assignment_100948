@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO-DO List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+</head>
+
+<body class="bg-info bg-gradient bg-opacity-10 min-vh-100 d-flex align-items-center justify-content-center py-4">
+
+    <div class="container" style="max-width: 680px;">
+
+        <div class="card border-0 shadow-sm rounded-4 p-10 p-md-5 mb-4 bg-white">
+
+            <div class="d-flex align-items-center justify-content-center gap-3 mb-4">
+                <i class="bi bi-calculator-fill text-primary fs-1"></i>
+                <h1 class="h2 fw-bold mb-0 text-dark">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor"
+                        class="bi bi-journal-check m-2" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M10.854 6.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 8.793l2.646-2.647a.5.5 0 0 1 .708 0" />
+                        <path
+                            d="M3 0h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1h1v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v1H1V2a2 2 0 0 1 2-2" />
+                        <path
+                            d="M1 5v-.5a.5.5 0 0 1 1 0V5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1zm0 3v-.5a.5.5 0 0 1 1 0V8h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1zm0 3v-.5a.5.5 0 0 1 1 0v.5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1z" />
+                    </svg>TO-DO List
+                </h1>
+            </div>
+
+            <div class="form-field grid-cols-3 m-2">
+                <input type="email" class="form-control g-col-2" id="task-title" placeholder="Enter a Task...">
+                <button onclick="addTask()" type="button" class="btn-solid theme-accent btn-lg w-40">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                        class="bi bi-plus-lg" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                    </svg>Add Task</button>
+            </div>
+            <div class="form-field grid-cols-2 m-2">
+                <div class="bg-info bg-opacity-30 rounded-4 p-3 p-md-5 mb-4 fg-primary ">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-list-ul mx-2" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m-3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2m0 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2m0 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2" />
+                    </svg>Total Tasks: <span id="t-task"></span>
+                </div>
+                <div class="bg-success bg-opacity-30 rounded-4 p-3 p-md-5 mb-4 fg-dark"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-check-circle-fill fg-success mx-2" viewBox="0 0 16 16">
+                        <path
+                            d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" />
+                    </svg>Completed: <span id="c-task"></span></div>
+            </div>
+            <div id = "tasks">
+                <div class="alert theme-warning p-2 my-2" role="alert">
+                    <p class="m-auto my-2">No Task Added!</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        let tcnt = 0
+        function addTask() {
+            task = document.getElementById("task-title").value
+            if (tcnt == 0) {
+                document.getElementById("tasks").innerHTML = `<div class="alert theme-success p-2 my-2" role="alert" id="tx${tcnt}">
+                    <input onchange="updateTask('c${tcnt}','tx${tcnt}')" type="checkbox" id="c${tcnt}" class="check m-3 theme-secondary border-success" 
+                        aria-label="completed" />
+                    <p class="m-2">${task}</p>
+                    <button onclick = "deleteTask('tx${tcnt}')" type="button" class="btn ms-auto bg-danger fg-white" aria-label="delete">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"
+                            class="bi bi-trash" viewBox="0 0 16 16">
+                            <path
+                                d="M5.5 5.5A.5.5 0 0 1 6 6v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5m2.5 0a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5m3 .5a.5.5 0 0 0-1 0v6a.5.5 0 0 0 1 0z" />
+                            <path
+                                d="M14.5 3a1 1 0 0 1-1 1H13v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4h-.5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1H6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1h3.5a1 1 0 0 1 1 1zM4.118 4 4 4.059V13a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4.059L11.882 4zM2.5 3h11V2h-11z" />
+                        </svg>
+                    </button>
+                </div>`
+                tcnt++
+            }
+            else{
+                document.getElementById("tasks").innerHTML += `<div class="alert theme-success p-2 my-2" role="alert" id="tx${tcnt}">
+                    <input onchange="updateTask('c${tcnt}','tx${tcnt}')" type="checkbox" id="c${tcnt}" class="check m-3 theme-secondary border-success" 
+                        aria-label="completed" />
+                    <p class="m-2">${task}</p>
+                    <button onclick = "deleteTask('tx${tcnt}')" type="button" class="btn ms-auto bg-danger fg-white" aria-label="delete">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"
+                            class="bi bi-trash" viewBox="0 0 16 16">
+                            <path
+                                d="M5.5 5.5A.5.5 0 0 1 6 6v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5m2.5 0a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5m3 .5a.5.5 0 0 0-1 0v6a.5.5 0 0 0 1 0z" />
+                            <path
+                                d="M14.5 3a1 1 0 0 1-1 1H13v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4h-.5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1H6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1h3.5a1 1 0 0 1 1 1zM4.118 4 4 4.059V13a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4.059L11.882 4zM2.5 3h11V2h-11z" />
+                        </svg>
+                    </button>
+                </div>`
+                tcnt++
+            }
+        }
+
+        function updateTask(cid,tid){
+            if(document.getElementById(cid).checked)
+                document.getElementById(tid).style.textDecoration = 'line-through'
+            else
+                document.getElementById(tid).style.textDecoration = 'none'
+        }
+
+        function deleteTask(tid){
+            document.getElementById(tid).innerHTML = ""
+            document.getElementById(tid).style.display = "none"
+        }
+    </script>
+
+
+
+
+</body>
+
+</html>
